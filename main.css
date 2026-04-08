@@ -1,0 +1,26 @@
+ body { 
+	background: var(--bg); 
+	color: var(--fontcolor);
+	font-family: monospace; 
+}
+
+ul {
+	font-family: helvetica;
+}
+li { 
+	list-style: square; 
+}
+.list {
+	list-style: square; 
+}
+#msg {
+	font-family: monospace;
+}   
+.light-theme {
+	background-color: var(--green); 
+	color: var(--black); 
+}
+.black-theme {
+	background-color: var(--black); 
+	color: var(--white); 
+} 
